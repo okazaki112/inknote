@@ -1,0 +1,83 @@
+{
+  "app": {
+    "name": "InkNote"
+  },
+  "notesList": {
+    "title": "InkNote",
+    "searchPlaceholder": "Search notes...",
+    "clearSearch": "Clear search",
+    "newNote": "New note",
+    "clearAll": "Clear all notes",
+    "minimize": "Minimize",
+    "close": "Close",
+    "noNotesYet": "No notes yet",
+    "clickToCreate": "Click + to create your first note",
+    "noMatches": "No matches",
+    "tryDifferent": "Try a different search term",
+    "pinned": "Pinned",
+    "unpinNote": "Unpin note",
+    "pinNote": "Pin note",
+    "delete": "Delete",
+    "emptyNote": "Empty note",
+    "justNow": "Just now",
+    "minutesAgo": "{{count}}m ago",
+    "hoursAgo": "{{count}}h ago",
+    "daysAgo": "{{count}}d ago"
+  },
+  "noteWindow": {
+    "allNotes": "All notes",
+    "changeColor": "Change color",
+    "font": "Font",
+    "fontSize": "Font Size",
+    "fontSizeHint": "Ctrl + Scroll to adjust font size",
+    "newNote": "New note",
+    "minimize": "Minimize",
+    "clearNote": "Clear note",
+    "close": "Close (Esc)",
+    "noteNotFound": "Note not found",
+    "highlighter": "{{color}} highlighter",
+    "previewMode": "Preview Mode",
+    "editMode": "Edit Mode",
+    "liveMode": "Live Preview"
+  },
+  "deleteModal": {
+    "title": "Clear this note?",
+    "message": "Everything on this note will be erased and you'll get a fresh page.",
+    "keepIt": "Keep it",
+    "clear": "Clear"
+  },
+  "deleteNoteModal": {
+    "title": "Delete this note?",
+    "message": "This action cannot be undone. The note will be permanently deleted.",
+    "cancel": "Cancel",
+    "confirm": "Delete"
+  },
+  "clearAllModal": {
+    "title": "Clear all notes?",
+    "message": "This action cannot be undone. All notes will be permanently deleted.",
+    "cancel": "Cancel",
+    "confirm": "Clear"
+  },
+  "tray": {
+    "newNote": "New Note",
+    "notesList": "Notes List",
+    "showAll": "Show All Notes",
+    "autoHide": "Edge Auto-Hide",
+    "quit": "Quit"
+  },
+  "settings": {
+    "language": "Language",
+    "chinese": "中文",
+    "english": "English",
+    "theme": "Theme Style",
+    "themeMinimal": "Minimal",
+    "themeInk": "Ink",
+    "themeCute": "Cute",
+    "themeArtistic": "Artistic",
+    "themeOcean": "Ocean",
+    "themeForest": "Forest",
+    "themeSunset": "Sunset",
+    "themeLavender": "Lavender",
+    "themeCoffee": "Coffee"
+  }
+}
